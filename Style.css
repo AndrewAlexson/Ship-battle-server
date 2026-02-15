@@ -1,0 +1,17 @@
+Server_Ship_Battle {
+background-color: LightCyan;
+} 
+
+QPushButton {
+padding: 5px;  
+border-radius: 4px; 
+border: 1px solid #3b2b1b1; 
+background-color: Khaki;
+transition-duration: 0.4s; 
+border-bottom: 4px solid #b2b1b1;
+} 
+
+QPushButton:hover {
+background-color: Yellow;
+color:green;
+}
